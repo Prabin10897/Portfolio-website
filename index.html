@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prabin Sharma Thakur · Data Science Analyst &amp; Statistical Programmer</title>
+  <meta name="description" content="Prabin Sharma Thakur is a Kathmandu-based developer moving into data science: R, tidyverse, statistical programming, time-series forecasting and data visualisation." />
+  <meta property="og:title" content="Prabin Sharma Thakur · Data Science Analyst" />
+  <meta property="og:description" content="Developer background, data-science focus: R, statistical programming, forecasting and clear reporting." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f8ba3" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // Set the theme before paint to avoid a flash.
+    (function () {
+      document.documentElement.classList.add("js");
+      var t = localStorage.getItem("theme");
+      if (t === "dark" || (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Prabin Sharma Thakur",
+      "jobTitle": "Junior Data Science Analyst",
+      "email": "mailto:prabinsharma644@gmail.com",
+      "telephone": "+9779742455600",
+      "address": { "@type": "PostalAddress", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+      "knowsLanguage": ["English", "Nepali", "Hindi"],
+      "knowsAbout": ["R", "Tidyverse", "Statistical programming", "Data analysis", "Time-series forecasting", "React"]
+    }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite (Lucide, ISC licence) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-file-down" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol>
+      <symbol id="i-sigma" viewBox="0 0 24 24"><path d="M18 7V4H6l6 8-6 8h12v-3"/></symbol>
+      <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+      <symbol id="i-braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></symbol>
+      <symbol id="i-git" viewBox="0 0 24 24"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 10.5l-6.1 1.7L12 18l-1.9-5.8L4 10.5l6.1-1.7z"/><path d="M19 3v4M21 5h-4"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+      <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Back to top">
+        <span class="brand-mark">PS</span>
+        <span class="brand-name">Prabin Sharma Thakur</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <mask id="theme-mask">
+                <rect width="24" height="24" fill="#fff"/>
+                <circle class="theme-bite" cx="18" cy="6" r="7" fill="#000"/>
+              </mask>
+            </defs>
+            <circle class="theme-core" cx="12" cy="12" r="8.5" fill="currentColor" mask="url(#theme-mask)"/>
+            <g class="theme-rays">
+              <g class="theme-rays-spin" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 1.5v2M12 20.5v2M1.5 12h2M20.5 12h2M4.6 4.6 6 6M18 18l1.4 1.4M4.6 19.4 6 18M18 6l1.4-1.4"/>
+              </g>
+            </g>
+            <g class="theme-stars" fill="currentColor">
+              <path class="theme-star" d="M19 1.6l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/>
+              <path class="theme-star" d="M22.2 7.4l.4.9.9.4-.9.4-.4.9-.4-.9-.9-.4.9-.4z"/>
+            </g>
+          </svg>
+        </button>
+        <button class="btn btn-primary btn-sm hide-mobile" type="button" data-print-resume>
+          <svg class="icon"><use href="#i-file-down"/></svg><span>Resume</span>
+        </button>
+        <button class="icon-btn show-mobile" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg class="icon icon-open"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close"><use href="#i-x"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <button class="btn btn-primary" type="button" data-print-resume>
+        <svg class="icon"><use href="#i-file-down"/></svg><span>Download Resume</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="hero-hi fade-in">Hi, I'm</p>
+        <h1 class="hero-name fade-in">PRABIN SHARMA THAKUR</h1>
+        <p class="hero-title fade-in"><span class="nowrap">Junior Data Science Analyst</span> <span class="dot">·</span> <span class="nowrap">Statistical Programmer</span></p>
+        <address class="hero-contact fade-in">
+          <a href="tel:+9779742455600"><svg class="icon"><use href="#i-phone"/></svg><span>+977 9742455600</span></a>
+          <a href="mailto:prabinsharma644@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><span>prabinsharma644@gmail.com</span></a>
+          <span><svg class="icon"><use href="#i-pin"/></svg><span>Kathmandu, Nepal</span></span>
+          <span><svg class="icon"><use href="#i-globe"/></svg><span>English · Nepali · Hindi</span></span>
+        </address>
+        <p class="hero-intro fade-in">
+          I'm a software developer moving into data science. I build enterprise web applications at Evolve Asia, where
+          tracing data from the backend through APIs to the screen is part of my daily work. I now apply that habit to
+          cleaning, exploring and explaining data with <strong>R</strong>, the <strong>tidyverse</strong> and
+          <strong>statistical programming</strong>.
+        </p>
+        <ul class="badges fade-in" aria-label="Strengths">
+          <li><svg class="icon"><use href="#i-check"/></svg>Attention to Detail</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Problem Solver</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Team Player</li>
+          <li class="badge-live"><span class="pulse" aria-hidden="true"></span>Open to Opportunities</li>
+        </ul>
+        <div class="hero-cta fade-in">
+          <button class="btn btn-primary btn-lg" type="button" data-print-resume>
+            <svg class="icon"><use href="#i-file-down"/></svg>Download Resume
+          </button>
+          <a class="btn btn-outline btn-lg" href="#projects">View Projects<svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><svg class="icon"><use href="#i-arrow-down"/></svg></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>About Me</h2>
+          <p>Where I am, and where I'm heading.</p>
+        </div>
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#i-target"/></svg></div>
+            <h3>Career objective</h3>
+            <p>
+              An entry-level Data Science Analyst or Statistical Programmer role where my software background (APIs,
+              structured data and systematic debugging) goes into cleaning, exploring, interpreting and communicating
+              data, while I build practical depth in SQL, Python, R and data visualisation.
+            </p>
+            <div class="chip-row">
+              <span class="chip chip-primary">Data Science Analyst</span>
+              <span class="chip chip-primary">Statistical Programmer</span>
+            </div>
+          </div>
+          <ol class="goals reveal">
+            <li>
+              <span class="goal-term">Short term</span>
+              <p>Join an analytics team and get hands-on experience with real business data.</p>
+            </li>
+            <li>
+              <span class="goal-term">Medium term</span>
+              <p>Build strong practical skills in SQL, Python, R, SAS and dashboard reporting.</p>
+            </li>
+            <li>
+              <span class="goal-term">Long term</span>
+              <p>Contribute to data-driven decisions on meaningful business projects, and keep learning AI, including LLMs.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Skills &amp; Expertise</h2>
+          <p>Honest levels: professional where I use it at work, foundational where I've completed formal training.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-chart"/></svg></div>
+              <span class="level">Foundational</span>
+            </div>
+            <h3>Data Analysis with R</h3>
+            <ul class="chips"><li>R</li><li>Tidyverse</li><li>dplyr</li><li>ggplot2</li><li>Tidy data</li><li>RStudio</li><li>Quarto</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-sigma"/></svg></div>
+              <span class="level">Foundational</span>
+            </div>
+            <h3>Statistics &amp; Modelling</h3>
+            <ul class="chips"><li>Exploratory Data Analysis</li><li>Data Wrangling</li><li>Statistical Modeling</li><li>Model Evaluation</li><li>Simulation</li><li>Profiling</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-trend"/></svg></div>
+              <span class="level">Project</span>
+            </div>
+            <h3>Machine Learning</h3>
+            <ul class="chips"><li>LSTM networks</li><li>Time-series forecasting</li><li>R² / MAPE evaluation</li><li>Model serving (Flask)</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-database"/></svg></div>
+              <span class="level">Basic</span>
+            </div>
+            <h3>Data Tools</h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>Excel</li><li>Google Sheets</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-monitor"/></svg></div>
+              <span class="level level-strong">Professional</span>
+            </div>
+            <h3>Frontend Development</h3>
+            <ul class="chips"><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>UI/UX</li><li>Performance tuning</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-braces"/></svg></div>
+              <span class="level level-strong">Professional</span>
+            </div>
+            <h3>APIs &amp; Data Handling</h3>
+            <ul class="chips"><li>REST</li><li>GraphQL</li><li>JSON</li><li>Data validation</li><li>Root-cause analysis</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-git"/></svg></div>
+              <span class="level level-strong">Professional</span>
+            </div>
+            <h3>Collaboration &amp; Tools</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>GitLab</li><li>Agile / Scrum</li><li>Claude (AI-assisted dev)</li></ul>
+          </article>
+          <article class="card skill-card reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
+              <span class="level">Foundational</span>
+            </div>
+            <h3>Data Ethics &amp; Communication</h3>
+            <ul class="chips"><li>Algorithmic bias</li><li>Data privacy</li><li>Responsible data use</li><li>Visual storytelling</li><li>Reproducible reports</li></ul>
+          </article>
+          <article class="card skill-card skill-next reveal">
+            <div class="skill-top">
+              <div class="card-icon"><svg class="icon"><use href="#i-sparkles"/></svg></div>
+              <span class="level level-next">Learning next</span>
+            </div>
+            <h3>On the Roadmap</h3>
+            <ul class="chips"><li>SAS</li><li>Advanced SQL</li><li>Dashboard reporting</li><li>LLMs</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>Professional Experience</h2>
+          <p>Building data-heavy enterprise applications, plus community work.</p>
+        </div>
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Frontend Developer <span class="muted-inline">with backend work</span></h3>
+                  <p class="tl-org">Evolve Asia (Evolve Pvt Ltd.)</p>
+                </div>
+                <div class="tl-meta">
+                  <span class="tl-date">May 2025 – Present</span>
+                  <span class="chip chip-success">Current</span>
+                </div>
+              </div>
+              <ul class="bullets">
+                <li>Develop and maintain responsive features for enterprise distributor management and billing applications using React and JavaScript.</li>
+                <li>Integrate REST and GraphQL APIs, mapping structured JSON responses into user-facing views.</li>
+                <li>Keep data consistent across the application and optimise component performance.</li>
+                <li>Resolve defects by reproducing issues, tracing root causes and verifying fixes.</li>
+                <li>Collaborate through Git and GitLab in an Agile/Scrum team, writing reusable, maintainable code.</li>
+              </ul>
+              <ul class="chips"><li>React</li><li>JavaScript</li><li>REST</li><li>GraphQL</li><li>JSON</li><li>GitLab</li><li>Agile/Scrum</li><li>Claude</li></ul>
+              <a class="text-link" href="#case-study">Case study: tracing data issues<svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="tl-item reveal">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <div class="card tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Volunteer <span class="muted-inline">Cyber Security Awareness Program</span></h3>
+                  <p class="tl-org">Mahendra Gram School, Sudal, Bhaktapur</p>
+                </div>
+                <div class="tl-meta"><span class="tl-date">31 July 2023</span></div>
+              </div>
+              <ul class="bullets">
+                <li>Organised an awareness program for students on cyberbullying, cybercrime prevention and protecting personal data on social media.</li>
+              </ul>
+              <ul class="chips"><li>Public speaking</li><li>Data privacy</li><li>Community</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats-band">
+      <div class="container">
+        <p class="stats-label reveal">Results at a glance</p>
+        <div class="stats reveal">
+          <div class="stat"><span class="stat-num" data-count="0.994" data-decimals="3">0.994</span><span class="stat-text">R² on 1-day gold price forecasts</span></div>
+          <div class="stat"><span class="stat-num" data-count="1.24" data-decimals="2" data-suffix="%">1.24%</span><span class="stat-text">MAPE on 1-day forecasts</span></div>
+          <div class="stat"><span class="stat-num" data-count="2" data-decimals="0">2</span><span class="stat-text">University data-science certifications</span></div>
+          <div class="stat"><span class="stat-num" data-count="3" data-decimals="0">3</span><span class="stat-text">Forecast horizons served live</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Selected Projects</h2>
+          <p>A forecasting model I built end to end, and how I track down data problems at work.</p>
+        </div>
+
+        <!-- Project 1 -->
+        <article class="card project reveal">
+          <div class="project-visual">
+            <div class="metrics-panel" role="table" aria-label="Reported model results">
+              <div class="mp-head" role="row">
+                <span role="columnheader">Horizon</span><span role="columnheader">R²</span><span role="columnheader">MAPE</span>
+              </div>
+              <div class="mp-row" role="row">
+                <span role="cell" class="mp-h">1-day</span>
+                <span role="cell"><b>0.9940</b><i class="bar" style="--w: 99.4%"></i></span>
+                <span role="cell"><b>1.24%</b><i class="bar bar-alt" style="--w: 46%"></i></span>
+              </div>
+              <div class="mp-row" role="row">
+                <span role="cell" class="mp-h">7-day</span>
+                <span role="cell"><b>0.9886</b><i class="bar" style="--w: 98.9%"></i></span>
+                <span role="cell"><b>1.67%</b><i class="bar bar-alt" style="--w: 63%"></i></span>
+              </div>
+              <div class="mp-row" role="row">
+                <span role="cell" class="mp-h">30-day</span>
+                <span role="cell"><b>0.9756</b><i class="bar" style="--w: 97.6%"></i></span>
+                <span role="cell"><b>2.67%</b><i class="bar bar-alt" style="--w: 100%"></i></span>
+              </div>
+              <p class="mp-note">Higher R² is better; lower MAPE is better. Reported on the evaluated data.</p>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">Final-year BIT project · Time-series forecasting</p>
+            <h3>Nepal Gold Price Prediction</h3>
+            <p>
+              A forecasting web app for gold prices in Nepal. I trained an LSTM neural network on historical gold price
+              data, served its predictions through a Python (Flask) backend, and built a React interface that shows
+              1-day, 7-day and 30-day forecasts.
+            </p>
+            <p class="tech-line">Python · LSTM · Flask · React · Time-series data</p>
+
+            <div class="arch">
+              <p class="arch-title"><svg class="icon"><use href="#i-layers"/></svg>Architecture</p>
+              <div class="arch-flow">
+                <div class="arch-box"><svg class="icon"><use href="#i-database"/></svg>Historical gold prices</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box"><svg class="icon"><use href="#i-cpu"/></svg>LSTM model</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box"><svg class="icon"><use href="#i-server"/></svg>Flask API</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box"><svg class="icon"><use href="#i-monitor"/></svg>React UI · 1/7/30-day</div>
+              </div>
+            </div>
+
+            <details class="notes">
+              <summary>Project notes<svg class="icon"><use href="#i-chevron"/></svg></summary>
+              <div class="notes-body">
+                <p><strong>Situation.</strong> Final-year Bachelor of Information Technology project: forecast gold prices in Nepal from historical price data.</p>
+                <p><strong>Actions.</strong> Built and trained an LSTM on the price series, exposed predictions through a Flask API, and presented the three horizons in a React interface.</p>
+                <p><strong>Reading the metrics.</strong> R² is the share of price variation the predictions explain; closer to 1 means a closer fit. MAPE is the average error as a percentage of the actual price. It does not show whether the model over- or under-predicts.</p>
+                <p><strong>Skills used.</strong> Time-series forecasting · Python · machine learning integration · presenting model outputs.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project project-reverse reveal" id="case-study">
+          <div class="project-visual">
+            <div class="trace-panel">
+              <p class="trace-title">Check the data at every step</p>
+              <ol class="trace">
+                <li><span class="trace-n">1</span><div><b>Backend response</b><small>Is the raw data right?</small></div></li>
+                <li><span class="trace-n">2</span><div><b>API mapping</b><small>Did a field or condition change?</small></div></li>
+                <li><span class="trace-n">3</span><div><b>Rendered view</b><small>Does the screen match the data?</small></div></li>
+                <li class="trace-found"><span class="trace-n"><svg class="icon"><use href="#i-search"/></svg></span><div><b>Mismatch found</b><small>Fix at the source, then verify</small></div></li>
+              </ol>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">Professional case study · Evolve Asia</p>
+            <h3>Tracing Data Issues in Enterprise Applications</h3>
+            <p>
+              In our distributor management and billing applications, data travels from backend services through REST
+              and GraphQL APIs to the interface, and errors can enter at any step. I reproduce the reported issue,
+              check the data at each step until the mismatch appears, trace the root cause, and verify the fix.
+            </p>
+            <p class="result"><svg class="icon"><use href="#i-check"/></svg>Issues get fixed at their source instead of patched on the surface, which keeps data consistent across the application.</p>
+            <p class="tech-line">Data validation · JSON · REST · GraphQL · Root-cause analysis</p>
+
+            <div class="arch">
+              <p class="arch-title"><svg class="icon"><use href="#i-layers"/></svg>Method</p>
+              <div class="arch-flow">
+                <div class="arch-box">Reproduce</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box">Hypothesise</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box">Test</div>
+                <svg class="icon arch-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                <div class="arch-box">Verify</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH (transferable skills) ============ -->
+    <section class="section section-muted" id="approach">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>From Code to Data</h2>
+          <p>The habits I use every day as a developer carry over directly to analysis work.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card approach-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#i-target"/></svg></div>
+            <h3>Logical problem-solving</h3>
+            <p class="ap-from"><span>In development</span>Breaking features and bugs into testable steps.</p>
+            <p class="ap-to"><span>In data</span>Breaking business questions into answerable steps.</p>
+          </article>
+          <article class="card approach-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#i-search"/></svg></div>
+            <h3>Attention to detail</h3>
+            <p class="ap-from"><span>In development</span>Catching wrong fields or conditions.</p>
+            <p class="ap-to"><span>In data</span>Spotting missing values, duplicates and inconsistent records.</p>
+          </article>
+          <article class="card approach-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#i-sigma"/></svg></div>
+            <h3>Investigating anomalies</h3>
+            <p class="ap-from"><span>In development</span>Reproduce, hypothesise, test.</p>
+            <p class="ap-to"><span>In data</span>Questioning surprising numbers before reporting them.</p>
+          </article>
+          <article class="card approach-card reveal">
+            <div class="card-icon"><svg class="icon"><use href="#i-layers"/></svg></div>
+            <h3>Understanding data flow</h3>
+            <p class="ap-from"><span>In development</span>Backend → API → screen.</p>
+            <p class="ap-to"><span>In data</span>Knowing where data originates, changes or gets lost.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section" id="certifications">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>Certifications</h2>
+          <p>University courses completed through Coursera in 2026.</p>
+        </div>
+        <div class="cert-list">
+          <article class="card cert reveal">
+            <div class="cert-badge"><svg class="icon"><use href="#i-award"/></svg></div>
+            <div class="cert-main">
+              <div class="cert-head">
+                <div>
+                  <p class="eyebrow">Johns Hopkins University · Coursera</p>
+                  <h3>R Programming</h3>
+                </div>
+                <span class="chip chip-success"><svg class="icon"><use href="#i-check"/></svg>Completed Sep 2026</span>
+              </div>
+              <ul class="bullets">
+                <li>Core programming language concepts in R, and configuring statistical programming software.</li>
+                <li>R loop functions and debugging tools; collecting detailed performance data with the R profiler.</li>
+                <li>Modules: Programming with R · Loop functions and debugging · Simulation and profiling.</li>
+              </ul>
+              <ul class="chips"><li>Debugging</li><li>Statistical Analysis</li><li>Simulations</li><li>Performance Tuning</li><li>Data Import/Export</li></ul>
+              <div class="cert-links">
+                <a class="text-link" href="https://coursera.org/verify/Q2SET54FA1CJ" target="_blank" rel="noopener">Verify on Coursera<svg class="icon"><use href="#i-external"/></svg></a>
+                <button class="text-link" type="button" data-lightbox="assets/r-programming-certificate.jpg">View certificate<svg class="icon"><use href="#i-image"/></svg></button>
+              </div>
+            </div>
+          </article>
+          <article class="card cert reveal">
+            <div class="cert-badge"><svg class="icon"><use href="#i-award"/></svg></div>
+            <div class="cert-main">
+              <div class="cert-head">
+                <div>
+                  <p class="eyebrow">Duke University · Coursera</p>
+                  <h3>Data Science with R <span class="muted-inline">Specialization</span></h3>
+                </div>
+                <span class="chip chip-success"><svg class="icon"><use href="#i-check"/></svg>Completed 2026</span>
+              </div>
+              <ul class="bullets">
+                <li>Transform and analyse data with R and the tidyverse, producing reproducible analyses of real-world datasets.</li>
+                <li>Build clear visualisations with RStudio and Quarto to communicate data-driven insights.</li>
+                <li>Apply ethical principles: addressing algorithmic bias, protecting data privacy and using data responsibly.</li>
+              </ul>
+              <div class="courses">
+                <p class="courses-title">Courses</p>
+                <ol>
+                  <li>Data Visualization and Transformation with R</li>
+                  <li>Data Tidying and Importing with R</li>
+                  <li>Data Science Ethics with R</li>
+                  <li>Data Modeling and Prediction with R</li>
+                </ol>
+              </div>
+              <ul class="chips"><li>Data Wrangling</li><li>EDA</li><li>ggplot2</li><li>Statistical Modeling</li><li>Model Evaluation</li><li>Version Control</li><li>Data Ethics</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section-muted" id="education">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>Education</h2>
+        </div>
+        <article class="card edu reveal">
+          <div class="edu-letter" aria-hidden="true">N</div>
+          <div class="edu-main">
+            <div class="edu-head">
+              <div>
+                <h3>Bachelor of Information Technology (BIT)</h3>
+                <p class="tl-org">Nilai University · Padmashree College, Kathmandu</p>
+              </div>
+              <span class="tl-date">2022 – 2026</span>
+            </div>
+            <p class="edu-note"><svg class="icon"><use href="#i-cap"/></svg><span>Final-year project: an LSTM neural network that forecasts Nepal's gold prices from historical time-series data. <a href="#projects">See project</a></span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Who is Prabin Sharma Thakur?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>A Kathmandu-based developer working at Evolve Asia since May 2025, building React applications backed by REST and GraphQL APIs. Prabin holds a Bachelor of Information Technology (2022–2026) and certifications in R Programming (Johns Hopkins) and Data Science with R (Duke), and is moving into data science and statistical programming.</p>
+          </details>
+          <details>
+            <summary>What roles are you looking for?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>Junior Data Science Analyst and entry-level Statistical Programmer roles, ideally on an analytics team working with real business data.</p>
+          </details>
+          <details>
+            <summary>Which tools do you use for data analysis?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>R with the tidyverse (dplyr, ggplot2), RStudio and Quarto at a foundational level, plus basic Python, SQL and Excel/Google Sheets. SAS is next on my learning list.</p>
+          </details>
+          <details>
+            <summary>How does a developer background help in data work?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>I already know where data comes from, how it changes between systems and where it gets lost. Debugging taught me to reproduce a problem, form a hypothesis and test it, which is the same discipline as questioning a surprising number before it goes into a report.</p>
+          </details>
+          <details>
+            <summary>Are you available to hire?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>Yes. I'm open to opportunities and based in Kathmandu. The quickest way to reach me is by <a href="mailto:prabinsharma644@gmail.com">email</a> or phone at <a href="tel:+9779742455600">+977 9742455600</a>.</p>
+          </details>
+          <details>
+            <summary>Which languages do you speak?<svg class="icon"><use href="#i-chevron"/></svg></summary>
+            <p>English, Nepali and Hindi.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section-muted" id="contact">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <h2>Let's Connect</h2>
+          <p>Hiring for a data role, or want to talk about a project? I'd like to hear from you.</p>
+        </div>
+        <div class="contact-buttons reveal">
+          <a class="btn btn-primary btn-lg" href="mailto:prabinsharma644@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>Email me</a>
+          <a class="btn btn-outline btn-lg" href="tel:+9779742455600"><svg class="icon"><use href="#i-phone"/></svg>Call +977 9742455600</a>
+        </div>
+        <div class="divider reveal"><span>OR</span></div>
+        <form class="card contact-form reveal" id="contact-form" novalidate>
+          <h3>Send a quick message</h3>
+          <div class="form-row">
+            <label>Name<input name="name" type="text" autocomplete="name" required placeholder="Your name" /></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com" /></label>
+          </div>
+          <label>Message<textarea name="message" rows="5" required placeholder="What would you like to talk about?"></textarea></label>
+          <p class="form-hint" id="form-hint" role="status"></p>
+          <button class="btn btn-primary btn-lg" type="submit"><svg class="icon"><use href="#i-send"/></svg>Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-loc"><svg class="icon"><use href="#i-pin"/></svg>Kathmandu, Nepal</p>
+        <h2 class="footer-name">Prabin Sharma Thakur</h2>
+        <p class="footer-bio">Developer turned data analyst in training. I turn messy data into clear, honest answers.</p>
+        <div class="footer-icons">
+          <a class="icon-btn" href="mailto:prabinsharma644@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+          <a class="icon-btn" href="tel:+9779742455600" aria-label="Phone"><svg class="icon"><use href="#i-phone"/></svg></a>
+          <!-- Add LinkedIn / GitHub links here when ready -->
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <a href="mailto:prabinsharma644@gmail.com">prabinsharma644@gmail.com</a>
+        <a href="tel:+9779742455600">+977 9742455600</a>
+        <a href="#contact" class="btn btn-primary btn-sm footer-hire">Hire Me</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Prabin Sharma Thakur. All rights reserved.</p>
+      <p>Data Science Analyst · Statistical Programmer · Kathmandu</p>
+    </div>
+  </footer>
+
+  <!-- Certificate lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Certificate">
+    <button class="icon-btn lightbox-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
+    <img alt="R Programming course certificate from Johns Hopkins University on Coursera, awarded to Prabin Sharma Thakur on Sep 15, 2026" />
+  </dialog>
+
+  <!-- ============ PRINT-ONLY RESUME (used by "Download Resume" → Save as PDF) ============ -->
+  <div class="print-resume" id="print-resume" aria-hidden="true">
+    <h1>Prabin Sharma Thakur</h1>
+    <p class="pr-title">Junior Data Science Analyst · Statistical Programmer</p>
+    <p class="pr-contact">Kathmandu, Nepal · +977 9742455600 · prabinsharma644@gmail.com · English, Nepali, Hindi</p>
+
+    <h2>Summary</h2>
+    <p>Software developer moving into data science. Professional experience building React applications on REST and GraphQL APIs, with a habit of tracing data from backend to screen. Certified in R Programming (Johns Hopkins) and Data Science with R (Duke). Built an LSTM model that forecasts Nepal's gold prices (1-day R² 0.994, MAPE 1.24%).</p>
+
+    <h2>Experience</h2>
+    <h3>Frontend Developer (with backend work), Evolve Asia (Evolve Pvt Ltd.) <span>May 2025 – Present</span></h3>
+    <ul>
+      <li>Develop and maintain responsive features for enterprise distributor management and billing applications using React and JavaScript.</li>
+      <li>Integrate REST and GraphQL APIs, mapping structured JSON responses into user-facing views.</li>
+      <li>Keep data consistent across the application and optimise component performance.</li>
+      <li>Resolve defects by reproducing issues, tracing root causes and verifying fixes.</li>
+      <li>Collaborate through Git and GitLab in an Agile/Scrum team.</li>
+    </ul>
+    <h3>Volunteer, Cyber Security Awareness Program, Mahendra Gram School, Bhaktapur <span>31 July 2023</span></h3>
+    <ul><li>Organised an awareness program for students on cyberbullying, cybercrime prevention and protecting personal data on social media.</li></ul>
+
+    <h2>Projects</h2>
+    <h3>Nepal Gold Price Prediction (final-year BIT project)</h3>
+    <ul>
+      <li>LSTM neural network on historical gold price time-series; predictions served through a Flask API; React interface for 1, 7 and 30-day forecasts.</li>
+      <li>Reported results: R² 0.9940 / 0.9886 / 0.9756 and MAPE 1.24% / 1.67% / 2.67% for 1 / 7 / 30-day horizons.</li>
+    </ul>
+
+    <h2>Certifications</h2>
+    <ul>
+      <li>R Programming, Johns Hopkins University (Coursera), Sep 2026. Verify: coursera.org/verify/Q2SET54FA1CJ</li>
+      <li>Data Science with R Specialization, Duke University (Coursera), 2026</li>
+    </ul>
+
+    <h2>Education</h2>
+    <p>Bachelor of Information Technology (BIT), Nilai University · Padmashree College, Kathmandu, 2022 – 2026</p>
+
+    <h2>Skills</h2>
+    <ul>
+      <li><b>Data analysis:</b> R, tidyverse, dplyr, ggplot2, Quarto (foundational); Python, SQL, Excel/Google Sheets (basic)</li>
+      <li><b>Statistics &amp; ML:</b> EDA, data wrangling, statistical modeling, model evaluation, LSTM time-series forecasting</li>
+      <li><b>Data handling:</b> JSON, REST and GraphQL APIs, data validation, root-cause analysis</li>
+      <li><b>Development:</b> React, JavaScript, HTML, CSS, Flask</li>
+      <li><b>Collaboration:</b> Git, GitHub, GitLab, Agile/Scrum</li>
+    </ul>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
