@@ -479,6 +479,11 @@ details[open] > summary .icon { transform: rotate(180deg); }
 .courses-title { font-size: 0.8rem; font-weight: 600; margin-bottom: 0.5rem; }
 .courses ol { list-style: decimal; padding-left: 1.25rem; display: grid; gap: 0.25rem; font-size: 0.9rem; color: hsl(var(--muted-foreground)); }
 @media (min-width: 640px) { .courses ol { grid-template-columns: 1fr 1fr; column-gap: 2rem; } }
+.courses ol { gap: 0.75rem; }
+.courses li { padding-left: 0.15rem; }
+.course-name { display: block; color: hsl(var(--foreground)); font-weight: 500; }
+.course-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 1rem; font-size: 0.8rem; }
+.course-meta .text-link { margin-top: 0; font-size: 0.8rem; }
 
 /* Education */
 .edu { display: flex; gap: 1.25rem; padding: 1.5rem; align-items: flex-start; }
@@ -570,4 +575,5 @@ details[open] > summary .icon { transform: rotate(180deg); }
   .print-resume h3 span { font-weight: 400; color: #444; white-space: nowrap; }
   .print-resume ul { list-style: disc; padding-left: 14pt; }
   .print-resume li { margin-bottom: 2pt; }
+  .print-resume ul ul { list-style: circle; margin-top: 2pt; }
 }

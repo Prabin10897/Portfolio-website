@@ -169,6 +169,7 @@
   document.querySelectorAll("[data-lightbox]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       dialogImg.src = btn.dataset.lightbox;
+      if (btn.dataset.alt) dialogImg.alt = btn.dataset.alt;
       if (dialog.showModal) dialog.showModal(); else window.open(btn.dataset.lightbox, "_blank");
     });
   });
